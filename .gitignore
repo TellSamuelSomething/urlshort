@@ -1,0 +1,10 @@
+# python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# frontend
+frontend/node_modules/
+frontend/dist/
+*.log
+.DS_Store
